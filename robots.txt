@@ -1,0 +1,7 @@
+# Preparado para https://carlabonesicorretora.com.br/
+# O site ainda é demonstrativo: as páginas têm "noindex". Tirar o noindex quando o site for aprovado.
+User-agent: *
+Allow: /
+Disallow: /espera/
+
+Sitemap: https://carlabonesicorretora.com.br/sitemap.xml
